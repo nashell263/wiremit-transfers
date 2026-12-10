@@ -10,7 +10,7 @@ I focused on the **backend**: a validated API with tests, and a careful database
 - Cancelling uses one atomic SQL statement, so two cancel requests at once cannot both succeed.
 - Money uses exact decimals (`Decimal` in Python, `NUMERIC(10,2)` in SQL), never floats.
 
-[Add one sentence about why backend/data suits you.]
+
 
 ## Start the service
 
